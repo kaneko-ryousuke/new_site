@@ -1,0 +1,6 @@
+.env
+/vendor/
+/source-assets/
+.DS_Store
+Thumbs.db
+.claude/settings.local.json
